@@ -2,6 +2,9 @@
 
 This is a free, easy-to-build (or source), modular, and customizable rally-style tower *design* that provides an adjustable platform for larger navigation devices and aftermarket lights by replacing or eliminating OEM components in the front end, including the headlight. 
 
+> [!TIP]
+> For more detailed documentation and interactive 3D models, visit **[t7.advgoats.com](https://t7.advgoats.com)**.
+
 ![Tower V06 render](images/renders/v07/tower-v07-angles.jpg)
 ![Tower V06 with adjuster](images/renders/v07/tower-v07_with_adjuster.png)
 ![Tower V06 installed](images/production/v06/v06_installed-cropped.jpg)
