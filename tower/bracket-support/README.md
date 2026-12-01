@@ -6,9 +6,9 @@ Two of these brackets replace Yamaha part [BW3-2831V-10-00](https://yamaha-motor
 
 ## Overview
 
-This assembly attaches to the steering head (two left-most holes) and provides virtually all support for the whole tower (right-most hole and top slot). This design retrains the two holes (centered) that the OEM headlight attach to since many crash bars use this as a mounting point.
+This assembly attaches to the steering head (two left-most holes) and provides virtually all support for the whole tower (right-most hole and top slot). This design retains the two holes (centered) that the OEM headlight attaches to since many crash bars use this as a mounting point.
 
-The assembly is essentially two sheets of material with spacers in between, similar to the [OEM bracket](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW32831V1000) that has spacers welded in between two small-gauge steel sheets. The mounting points on the frame serves as spacers 
+The assembly is essentially two sheets of material with spacers in between, similar to the [OEM bracket](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW32831V1000) that has spacers welded in between two small-gauge steel sheets. The mounting points on the frame serve as spacers.
 
 The OEM bolts that attach the bracket to the steering head are reused.
 
@@ -22,7 +22,7 @@ The OEM bolts that attach the bracket to the steering head are reused.
 
 A composite is highly recommended primarily because this assembly occasionally sees lateral impacts from hard crashes where the side panels are impacted. With the bike at stock this is rare, but using crash bars that bolt onto this assembly greatly increases the likelihood of lateral stress. A metal will bend, such as with the OEM bracket, but a composite may flex and then return to its original position.
 
-Since using composites increases the complexity of fabrication, 7075 T6 aluminum of the same gauge can be used as an alternative. This alloy has a much higher yield strength than other alloys or common steals and will be more resistant to bending.
+Since using composites increases the complexity of fabrication, 7075 T6 aluminum of the same gauge can be used as an alternative. This alloy has a much higher yield strength than other alloys or common steels and will be more resistant to bending.
 
 ## Installation Notes
 
@@ -55,11 +55,11 @@ The top-most mounting point is slotted. This allows for adjustability to account
 |M8 locknut|[93625A114](https://www.mcmaster.com/93625A114)|2[^2]|
 |M8 washer|[93475A270](https://www.mcmaster.com/93475A270/)|2[^2]|
 
-[^1]: if using a crash bar that mounts to the this bracket*
+[^1]: if using a crash bar that mounts to this bracket*
 [^2]: if not reusing [OEM bolts](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3283360000)*
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

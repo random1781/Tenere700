@@ -6,7 +6,7 @@
 
 One Aux Bracket can be added per side to the outside face of the [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) to support the [OEM cigarette lighter port](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=B568254B0100) and an additional device such as a USB charger on the opposite side where the [OEM blank space](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=2BS247470000) is.
 
-Both versions of this bracket support one cigarette lighter-style adapter while V06 adds two 8mm cutouts for 12.5mm (0.5") cutouts for switches.
+Both versions of this bracket support one cigarette lighter-style adapter while V06 adds two 12.5mm (0.5") cutouts for switches.
 
 ## Fabrication Notes
 
@@ -22,11 +22,11 @@ This is simply bolted on to the side of the [Tower Brackets](https://github.com/
 
 The wires for the [OEM cigarette lighter port](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=B568254B0100) will need to be extended in order for them to reach the connector.
 
-Bend lines are indicated by dashed lines and are dimensioned in accordiance with SendCutSend's [guidelines](https://sendcutsend.com/materials/5052-aluminum/) for 0.125" 5025 aluminum.
+Bend lines are indicated by dashed lines and are dimensioned in accordance with SendCutSend's [guidelines](https://sendcutsend.com/materials/5052-aluminum/) for 0.125" 5052 aluminum.
 
 ## Other Notes
 
-If ordering these from on online service such as [SendCutSend](https://sendcutsend.com/), it's cheaper to get two of the same design rather than one of each.
+If ordering these from an online service such as [SendCutSend](https://sendcutsend.com/), it's cheaper to get two of the same design rather than one of each.
 
 ---
 
@@ -47,6 +47,6 @@ Likewise, sourcing quality USB chargers is important and difficult. Many cheap c
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

@@ -49,15 +49,15 @@ If using [SendCutSend](https://sendcutsend.com) to fabricate this, there will be
 |clamp|-|2|
 |back-plate|-|1|
 |M5 countersunk bolts|-|4[^1]|
-|M5 nuts|[91287A307](https://www.mcmaster.com/91287A307/)|2[^2]|
+|M5 nuts|-|2[^2]|
 |M5x12 bolts|[90991A127](https://www.mcmaster.com/90991A127/)|8[^3]|
 
 [^1]: Length will depend on your use case.
-[^2]: You can use wingnuts to make it easier to remove the tablet.
+[^2]: You can use wing nuts to make it easier to remove the tablet.
 [^3]: Alternatively you can use [tamper resistant bolts](https://www.mcmaster.com/91900A856/) to make it harder to remove the tablet.
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

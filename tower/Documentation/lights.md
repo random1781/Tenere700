@@ -16,18 +16,18 @@ Many "auxiliary lights" fall into two categories: spot beams for distance (which
 
 Some lights (LP4, XL80, R7, D7 Pro) are designed and advertised as driving lights and fit that role well. They are a good option for a plug-and-play solution.
 
-You can also mix and match to essentially build your own beam pattern. For example, a Squadron Pro could serve as a general purpose light angled further out on the road to give distance and you could add two S1s with a Wide Corning lens to illuminate the immediate area and periphery. Mixing and matching is a good idea if you really want to tailor the beam pattern to your specific use-case, but it generally winds up being more expensive.
+You can also mix and match to essentially build your own beam pattern. For example, a Squadron Pro could serve as a general purpose light angled further out on the road to give distance and you could add two S1s with a Wide Cornering lens to illuminate the immediate area and periphery. Mixing and matching is a good idea if you really want to tailor the beam pattern to your specific use-case, but it generally winds up being more expensive.
 
 ### Control
 
-The majority of aftermarket lights simply turn on to 100% brightness and assume you have a mechanism to dim them. Baja Design's XL80 Pro is a notable exception to this: it has a third wire that, when grounded will dim the light to 80% and is a good, easy-to-use solution that doesn't require a (generally expensive) aftermarket product to dim.
+The majority of aftermarket lights simply turn on to 100% brightness and assume you have a mechanism to dim them. Baja Designs' XL80 Pro is a notable exception to this: it has a third wire that, when grounded will dim the light to 80% and is a good, easy-to-use solution that doesn't require a (generally expensive) aftermarket product to dim.
 
 If you wish to dim an aftermarket light, generally any PWM dimmer will work, such as...
 
 - [Skene IQ-275X](https://skenelights.com/skene-iq-275x.html) is a good way to control the lights without being [excessively complicated, expensive, or unnecessarily connecting to the CAN bus](https://www.hexezcan.com/select-your-bike-yamaha/).
 - [Eastern Beaver EB-DimR 1/2](https://www.easternbeaver.com/Main/Products/Light_Accessories/Led_Light_Accessories.html)
 
-The Tenere's high beam is a bit different than most. If you want to use a light with built-in dimming or if you have a non-X version of the Skene controller, you'll need to use a relay. Read about that [here](https://github.com/random1781/Tenere700/tree/main/tower/Documents/tenere_high_beam.md).
+The Tenere's high beam is a bit different than most. If you want to use a light with built-in dimming or if you have a non-X version of the Skene controller, you'll need to use a relay. Read about that [here](https://github.com/random1781/Tenere700/tree/main/tower/Documentation/tenere_high_beam.md).
 
 ## Aftermarket light specs
 
@@ -42,20 +42,20 @@ A not-comprehensive and not necessarily up-to-date (price) list of specs pulled 
 |Baja Designs|[XL Pro](https://www.bajadesigns.com/products/xl-pro-led-auxiliary-light-pod/)|4600|1111g|4.43"|329.95|41.4|3|13.94|4.14|
 |Baja Designs|[S1](https://www.bajadesigns.com/products/s1-black-led-auxiliary-light-pod-pair/)|2320|182g|2.1"|232.95 (pair)|19.596|1.42|9.95|12.74|
 |Baja Designs|[S2](https://www.bajadesigns.com/products/s2-pro-black-led-auxiliary-light-pod/?sku=480001)|2245|227g|2.93"|180.95|23.46|1.7|12.4|9.88|
-|Clearwater Lights|[Super Sevina](https://www.clearwaterlights.com/products/super-sevina-universal-off-road-light-kit)|10000|794g|4.7" round"|700|70||14.28|12.59|
+|Clearwater Lights|[Super Sevina](https://www.clearwaterlights.com/products/super-sevina-universal-off-road-light-kit)|10000|794g|4.7" round|700|70||14.28|12.59|
 |Denali|[D7](https://denalielectronics.com/products/dnl-d7-050)|7665|816g|4.9" round|335||5|22.88|9.39|
 |Denali|[D7 Pro](https://denalielectronics.com/pages/d7pro)|11600|756.8g|4.9" round|399|98|8|29.07|15.32|
 |Denali|[D4](https://denalielectronics.com/products/dnl-d4-050)|4380|703g|3.9"|219||3.3|20|6.23|
 
-## Confirmed compatiblity
+## Confirmed compatibility
 
 These lights have been installed and fit:
 
 - Baja Designs XL80 Pro
   - Requires (4):
     - [11/16" spacers](https://www.mcmaster.com/92511A045)
-	- [1/4-20 1 1/4" bolts](https://www.mcmaster.com/92949A544)
-	- [1/4" oversized washers](https://www.mcmaster.com/98363A113)
+    - [1/4-20 1 1/4" bolts](https://www.mcmaster.com/92949A544)
+    - [1/4" oversized washers](https://www.mcmaster.com/98363A113)
   - Requires an automotive relay to use the built-in dimming feature
   - NOTE: This light is extremely bright, and the 80% dimming feature is convenient but not dim enough for road use at its intended angle. This means that, in order to not be a dick to others in front of you, the light needs to be angled downward more than is ideal.
 - Baja Designs LP4 Pro
@@ -68,14 +68,14 @@ These lights have been installed and fit:
 These are a few that have been digitally mocked-up based on schematics:
 
 <p align="center">
-	Baja Designs Squadron Pro and (2) S1s<br>
-	<img src="./images/lights/squadron_s1.jpg">
+    Baja Designs Squadron Pro and (2) S1s<br>
+    <img src="./images/lights/squadron_s1.jpg">
 </p>
 <p align="center">
-	Ruby R7<br>
-	<img src="./images/lights/r7.jpg">
+    Ruby R7<br>
+    <img src="./images/lights/r7.jpg">
 </p>
 <p align="center">
-	Denali D7 Pro<br>
-	<img src="./images/lights/d7pro.jpg">
+    Denali D7 Pro<br>
+    <img src="./images/lights/d7pro.jpg">
 </p>

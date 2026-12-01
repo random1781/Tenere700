@@ -34,9 +34,9 @@ The Support Brackets should first be loosely installed.
   - Tower Bracket
     - Spacer
       - Support Bracket
-    	- M8 washer
-	      - Spacer
-	    - M8 washer
+        - M8 washer
+          - Spacer
+        - M8 washer
       - Support Bracket
     - Spacer
   - Tower Bracket
@@ -46,7 +46,7 @@ The Support Brackets should first be loosely installed.
 1. From the inside of the panels, slide the neoprene washers onto the M6x40 bolts followed by the oversized M6 washers and M6 nut (but do not tighten).
 1. Loosely thread the M6x40 bolts to the M6/M8 adapters.
   
-You are now in able to align the entire threaded rod to a natural position in the slot based off the position of the side panels. Once this is in place, snug the M6/M8 thread adapters so the threaded rod stays in place, but do not torque it down.
+You are now able to align the entire threaded rod to a natural position in the slot based on the position of the side panels. Once this is in place, snug the M6/M8 thread adapters so the threaded rod stays in place, but do not torque it down.
 
 Install the remaining brackets and headlight.
 
@@ -68,7 +68,7 @@ Once this is complete, tighten the nuts on the M6x40 bolts. They should be just 
 8. Primary light
 9. Secondary light with vertical adjustment
 10. [Support Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support) attachment point (M8x65 bolts and coupler)
-11. Seconday attachment point for side panels - alignment not yet verified
+11. Secondary attachment point for side panels - alignment not yet verified
 
 ---
 
@@ -76,7 +76,7 @@ The length of the spacers has some tolerance. +/- 1-3mm is acceptable without ne
 
 ---
 
-The M6 neoprene washers should be as thick and compressible as possible. The angle of the OEM side panels where the M6 bolts clamps onto is not perfectly parallel to the Support Brackets, so the purpose of these washers is to provide damping for the tension needed to secure the panels.
+The M6 neoprene washers should be as thick and compressible as possible. The angle of the OEM side panels where the M6 bolts clamp onto is not perfectly parallel to the Support Brackets, so the purpose of these washers is to provide damping for the tension needed to secure the panels.
 
 ## Necessary hardware
 |Component|Part Number|Quantity|
@@ -97,10 +97,10 @@ The M6 neoprene washers should be as thick and compressible as possible. The ang
 
 ## Version History
 
-- 8b - reduced the radius of the top arc that goes around the GPS bar. In one instance this was impact the windscreen.
+- 8b - reduced the radius of the top arc that goes around the GPS bar. In one instance this was impacting the windscreen.
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

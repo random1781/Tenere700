@@ -32,7 +32,7 @@ The price to fabricate (2) of these using [SendCutSend](https://sendcutsend.com)
 
 The outer width of the [OEM bracket](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW32831V1000) (from outer face to outer face) is 27mm. This design references a material gauge of 3mm for each bracket, leaving 21mm of inner space that needs to be filled. This design calls for 20mm spacers, each paired with (2) M8 washers to fill this void, however depending on the specific hardware used, the two washers may not be necessary.
 
-Try to bring the gap as close to 21mm as possible, but there is a 1-2mm tolerance either way and does not need to be exact. However, ensure that you are consistent with what you do across all the spacers.
+Try to bring the gap as close to 21mm as possible, but there is a 1-2mm tolerance either way and it does not need to be exact. However, ensure that you are consistent with what you do across all the spacers.
 
 ---
 
@@ -53,10 +53,10 @@ Although steel spacers are referenced below, aluminum spacers are preferred.
 |M8 washer|[93475A270](https://www.mcmaster.com/93475A270/)|4[^1] and 2-4[^2]|
 
 [^1]: if not reusing [OEM bolts](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3283360000)*
-[^2]: as needed to fill the any gap in between spacers and the bracket
+[^2]: as needed to fill any gap in between spacers and the bracket
 
 ## Support
 
-If you find this useful, consider helping keeping the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
+If you find this useful, consider helping keep the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

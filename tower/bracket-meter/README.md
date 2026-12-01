@@ -19,7 +19,7 @@ The four small holes are arranged in an [AMPS pattern](https://support.garmin.co
 
 **Reference dimensions:** front face width: 112mm / front face height: 150mm
 
-This part does not experience much stress and can be made with most aluminum alloy that allow for bending.
+This part does not experience much stress and can be made with most aluminum alloys that allow for bending.
 
 The gauge accounts for the overall width after bending the tabs. This also allows the [OEM Dampers](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=5PS835130000) (grommets) to be reused.
 
@@ -27,7 +27,7 @@ The tabs should be bent to 90 degrees. Take care to ensure the bend direction is
 
 The holes for the AMPS pattern are not necessary and can be omitted along with the hole in the center of the AMPS pattern.
 
-Bend lines are indicated by dashed lines and are dimensioned in accordiance with SendCutSend's [guidelines](https://sendcutsend.com/materials/5052-aluminum/) for 0.125" 5025 aluminum.
+Bend lines are indicated by dashed lines and are dimensioned in accordance with SendCutSend's [guidelines](https://sendcutsend.com/materials/5052-aluminum/) for 0.125" 5052 aluminum.
 
 ## Installation Notes
 
@@ -41,11 +41,11 @@ Zip-tie or tape the sensor inline with this bundle taking care to position it so
 
 ---
 
-The M5 neoprene washers should go in between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support). The M5 oversized washers (2) should go in between the M5 locknuts and the bottom tabs and (2) in between the M5x22 screw head and the [Aux Brackets]().
+The M5 neoprene washers should go in between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support). The M5 oversized washers (2) should go in between the M5 locknuts and the bottom tabs and (2) in between the M5x22 screw head and the [Aux Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux).
 
 ## Other Notes
 
-- The M5 oversized neoprene washers are not available from McMaster. These are meant to damper the whole bracket/display assembly as well as fill the gap between the tabs and the [Support Brackets](). The dimensions don't need to be exact and the only really significant dimension is the thickness. This should account for the distance between the tabs and the [Support Brackets](), which will vary, but is approximately 3-5mm.
+- The M5 oversized neoprene washers are not available from McMaster. These are meant to dampen the whole bracket/display assembly as well as fill the gap between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support). The dimensions don't need to be exact and the only really significant dimension is the thickness. This should account for the distance between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support), which will vary, but is approximately 3-5mm.
 - The length of the M5x22 screws accommodates the [Aux Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux) with a 3mm gauge.
 - The cable from the [OEM Display Meter](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3835002000) sticks out the back about 25mm.
 
@@ -54,15 +54,15 @@ The M5 neoprene washers should go in between the tabs and the [Support Brackets]
 |Component|Part Number|Quantity|
 |--|--|--|
 |bracket-meter|-|1|
-|M5x22mm button head screw|[90202A105](https://www.mcmaster.com/92095A482)|4|
+|M5x22mm button head screw|[92095A482](https://www.mcmaster.com/92095A482)|4|
 |M5 locknut|[93625A112](https://www.mcmaster.com/93625A112/)|4|
 |M5 oversized washer|[93849A103](https://www.mcmaster.com/93849A103)|4|
-|M5 oversized neoprene washer, 3-5mm thick|[93625A112](https://www.mcmaster.com/93625A112/)|4|
+|M5 oversized neoprene washer, 3-5mm thick|-|4|
 |Damper|[5PS-83513-00-00](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=5PS835130000)|3|
 |Screw|[90164-05001-00](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=901640500100)|3|
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

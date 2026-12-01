@@ -21,7 +21,7 @@ Mounting brackets:
 
 The entire assembly mounts via [Bracket Antenna](bracket_antenna), which has a 12mm post that gets clamped by the same AMPS mounting block that is attached to the Tenere's GPS bar.
 
-[Bracket Display](bracket_display) is held in place underneath [Bracket Antenna](bracket_antenna) by the bolts that mount the antenna itself to the its bracket.
+[Bracket Display](bracket_display) is held in place underneath [Bracket Antenna](bracket_antenna) by the bolts that mount the antenna itself to its bracket.
 
 The display enclosure is then bolted on to the [Bracket Display](bracket_display).
 

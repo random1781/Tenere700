@@ -38,7 +38,7 @@ If installing this in lieu of the [OEM bracket](https://yamaha-motor.com/parts/d
 
 There is a 5mm gap between the front face of this bracket and the back face of the Display Meter, however the (4) corner holes have ~10mm of clearance. This is important to keep in mind when selecting hardware if you intend to mount the Display Meter somewhere other than the OEM location.
 
-The connector and wiring harness sticks out approximately 25mm from the rear face of this bracket.
+The connector and wiring harness stick out approximately 25mm from the rear face of this bracket.
 
 ## Necessary hardware
 
@@ -46,6 +46,6 @@ None if mounting in the OEM location.
 
 ## Support
 
-If you find this useful, consider helping keeping the beer fridge stocked...
+If you find this useful, consider helping keep the beer fridge stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

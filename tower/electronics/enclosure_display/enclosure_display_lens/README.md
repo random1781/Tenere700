@@ -4,4 +4,4 @@
 
 ## Material
 
-Transparent acryllic or similar material. Maximum thickness is 2mm.
+Transparent acrylic or similar material. Maximum thickness is 2mm.

@@ -18,14 +18,14 @@ This is a design for a *carrier only*. Since every motorcycle is different, a mo
 Currently in the [CAD/STEP](cad/STEP) directory you will find:
 - `dog_carrier-v01.STEP`: The basic configuration of the panels, joints, and braces without any holes for fastening.
 - `dog_carrier-bolt_holes-v01.STEP`: This is the same as above but has 4mm holes to bolt everything together.
-	
+    
 Each directory ([panels](panels), [joints](joints), and [braces](braces)) currently has flat vector files for each part. You can submit these to [SendCutSend](https://sendcutsend.com/) for fabrication. Specifications can be found in the respective directories.
 
 ## How do I build it?
 
 This version is an initial model that provides general sizes and angles. A future version will include more detailed plans and diagrams, including optional bolt holes, side patterns for mounting things, and files that you can submit to [SendCutSend](https://sendcutsend.com/) to have the parts produced there.
 
-- [Panels](panels) - Composites are harder to work with if you're not setup for it. I recommend these be fabricated by SendCutSend or another local service.
+- [Panels](panels) - Composites are harder to work with if you're not set up for it. I recommend these be fabricated by SendCutSend or another local service.
 - [Joints](joints) - These are all 22 gauge stainless steel sheet metal cut to size, bent, and drilled. Cutting and drilling are simple, but bending uniformly and to the appropriate angles might be difficult without the appropriate tools.
 - [Braces](braces) - These are by far the easiest to make yourself. While the plans here call for sheet metal to be bent to 90 degrees, you can simply use angle aluminum which is both cheaper and stronger. With this method, all you have to do is cut these pieces to length, file off some edges, and drill holes. You can save a significant amount of money doing this.
 
@@ -43,7 +43,7 @@ If you do wind up using this design, share some pictures!
 
 ## Support
 
-If you find this useful, consider helping keeping the ~~beer fridge~~ treat bags stocked...
+If you find this useful, consider helping keep the ~~beer fridge~~ treat bags stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)
 

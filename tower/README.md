@@ -10,7 +10,7 @@ This is a free, easy-to-build (or source), modular, and customizable rally-style
 
 The functional goals are to:
 - Make space in the dash for additional components and aftermarket parts
-- Provide a stable platform for large/heavy devices (i.e. tablets)
+- Provide a stable platform for large/heavy devices (e.g. tablets)
 - Provide adjustability and customization
 - Increase illumination with brighter light(s)
 - Reduce overall weight
@@ -45,8 +45,8 @@ Choose your own! Mix and match! As long as the lights are <= ~5" / 127mm and hav
   - [Baja Designs](https://www.bajadesigns.com/)
     - 2x Squadron Pro
     - 1x XL80 and 1x Squadron Pro
-	- 1x Squadron Pro and 2x S1
-	- 1x LP4
+    - 1x Squadron Pro and 2x S1
+    - 1x LP4
   - [Denali Electronics](https://denalielectronics.com/)
     - 2x D4
     - 1x D7 and 1x D4
@@ -56,7 +56,7 @@ Choose your own! Mix and match! As long as the lights are <= ~5" / 127mm and hav
 
 ##### Hardware
 
-The rest is just hardware, the majority of which can be found at a local hardware store - one with one of those aisles of meticulously organized drawers of fasteners (think Ace or True Value and not Home Depot or Lowe's). All hardware in the reference design is based off inventory and designs from [McMaster-Carr](https://www.mcmaster.com/).
+The rest is just hardware, the majority of which can be found at a local hardware store - one with one of those aisles of meticulously organized drawers of fasteners (think Ace or True Value and not Home Depot or Lowe's). All hardware in the reference design is based on inventory and designs from [McMaster-Carr](https://www.mcmaster.com/).
 
 Whatever hardware you use, make sure it's stainless or some other corrosion-resistant material. We all know this, right?
 
@@ -86,7 +86,7 @@ If yes, then you might be interested in this.
 
 ## Reference design
 
-While this design is meant to be flexible and customizable, for the sake a common baseline, this design and bill of materials here is calls for for 1x Baja Designs XL80 on the top mounting point. 
+While this design is meant to be flexible and customizable, for the sake of a common baseline, the design and bill of materials here call for 1x Baja Designs XL80 on the top mounting point. 
 
 The baseline for hardware and fasteners is [McMaster-Carr](https://www.mcmaster.com/) since everything except oversized neoprene washers can be obtained from there. This isn't necessarily recommended, however, since in many cases their minimum quantities per item are much higher than is required by this design. It's recommended that you first go to your local hardware store (such as Ace or True Value) that has the endless aisles of small drawers with fasteners and get everything you can from there and then order any remaining items online.
 
@@ -94,7 +94,7 @@ There is a substantial amount of flexibility regarding materials and fasteners u
 
 ## Documents
 
-- [Version history](https://github.com/random1781/Tenere700/tree/main/tower/Documents/CHANGELOG.MD)
+- [Version history](https://github.com/random1781/Tenere700/tree/main/tower/Documentation/CHANGELOG.MD)
 - [Electronics build](https://github.com/random1781/Tenere700/tree/main/tower/electronics)
 
 ## To do
@@ -119,7 +119,7 @@ If you do wind up using this design, share some pictures!
 
 ## Support
 
-If you find this useful, consider helping keeping the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
+If you find this useful, consider helping keep the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)
 

@@ -4,7 +4,7 @@
 
 Traditionally the high beam switch on motorcycles is a simple on/off switch for another light. The Tenere is different: a wire coming from the ECU splits into two wires: one going directly to the headlight (blue/black) and one going to the high beam switch before also going to the headlight (solid yellow).
 
-This wire from the ECU puts out a low voltage when turn the key on but before starting the engine (I don't remember exactly what it is) and 12V when the engine is running. This is just a **logic** signal and is not meant to provide power to any devices.
+This wire from the ECU puts out a low voltage when you turn the key on but before starting the engine (I don't remember exactly what it is) and 12V when the engine is running. This is just a **logic** signal and is not meant to provide power to any devices.
 
 With just the low beams on, the switch is closed (on). When you turn the high beams on, you open the switch (off).
 
@@ -23,7 +23,7 @@ The safest way to use the OEM high beam switch to turn on lights is with a circu
 ![High beam invert schematic](hbb-v01-conn.svg)
 
 The comparator is inactive when the voltage from the high beam wire (yellow) is > ~4V. In other words, when the high beam switch is off. The comparator's output is pulled up to 12V when it's inactive.
-The comparator activates when the voltage from the high beam wire (yellow) is < ~4V. In otherwords, when you turn the high beam switch on, the comparator activates, which latches its output to ground.
+The comparator activates when the voltage from the high beam wire (yellow) is < ~4V. In other words, when you turn the high beam switch on, the comparator activates, which latches its output to ground.
 
 The comparator's output drives a P-channel MOSFET, so when the comparator is inactive and outputting 12V, the MOSFET is off. When the comparator activates (high beam switch = on), the comparator's output drops to ground and the MOSFET turns on, powering whatever you have plugged into it.
 

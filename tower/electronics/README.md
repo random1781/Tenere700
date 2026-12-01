@@ -74,15 +74,15 @@ The displays are mounted to the GPS bar clamp along with the GPS antenna.
     - [KB2040](https://www.adafruit.com/product/5302)
   - [Bar controller gasket](bar_controller/bar_controller_gasket)
 
-The boards are connected via an I2C bus to the Arduino. The GPS is also connected to the USB hub both to power everything and to pass data to the tablet more accurate location data to the tablet.
+The boards are connected via an I2C bus to the Arduino. The GPS is also connected to the USB hub both to power everything and to pass more accurate location data to the tablet.
 
 ## Is this necessary?
 
 About as necessary as any other mod people do to their bikes.
 
-## Background
+## Why keep the OEM dash?
 
-When I initially began spitballing a tower, I wanted to completely exclude the OEM dash. While this is 98% feasible, the odometer and trip meter are calculated and stored in the OEM dash. Because of this, while virtually everything about the bike is easily available from the CAN bus with a cheap dongle, these values aren't because they never leave the OEM dash. The trip meter in particular is really important to me because I'm normally a frequent user of it while riding offroad, but the Tenere's UI makes them unusable for this purpose.
+When I initially began spitballing a tower, I wanted to completely exclude the OEM dash. While this is 98% feasible, the odometer and trip meter are calculated and stored in the OEM dash. Because of this, while virtually everything about the bike is easily available from the CAN bus with a cheap dongle, these values aren't because they never leave the OEM dash. The trip meter in particular is really important to me because I'm normally a frequent user of it while riding offroad, but the Tenere's UI makes it unusable for this purpose.
 
 ![Production dash](images/production_dash.jpg)
 ![Electronics enclosure](images/electronics_enclosure.jpg)

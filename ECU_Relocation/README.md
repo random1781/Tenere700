@@ -11,9 +11,9 @@ The primary goal was to find a position for the ECU that put the least strain on
 
 ## Installation Notes
 
-- I rerouted the ECU wire assembly next to and over the airbox to enter the battery compartment along with the other cables on the top left side. I did not cut or trim anything the box, but be sure the wire bundle is not rubbing against anything.
+- I rerouted the ECU wire assembly next to and over the airbox to enter the battery compartment along with the other cables on the top left side. I did not cut or trim anything in the box, but be sure the wire bundle is not rubbing against anything.
 - At the very least, the strap on the OEM seat will have to be removed in order to make space for the ECU. I had to cut some of the plastic off of the bottom of my seat.
-- The mount has slots that align with the slots of the OEM rubber cover for the ECU. You will have to print our source 2x shims approximately 3x16x37mm to mount the ECU to the [Base](cad/v02/battery_topper-v02.stl)
+- The mount has slots that align with the slots of the OEM rubber cover for the ECU. You will have to print or source 2x shims approximately 3x16x37mm to mount the ECU to the [Base](cad/v02/battery_topper-v02.stl)
 - You can probably get away without using any tape for the [Base](cad/v02/battery_topper-v02.stl), but the [Wedge](cad/v02/wedge-v02.stl) will need some.
 
 ## Why?
@@ -40,6 +40,6 @@ This is inexplicably placed *directly* over the ECU, and in my case, it cracked 
 
 ## Support
 
-If you find this useful, consider helping keeping the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
+If you find this useful, consider helping keep the ~~beer fridge~~ [Nalgene flasks](https://nalgene.com/product/10oz-flask/) stocked...
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N86PBC2)

@@ -6,7 +6,7 @@
 ## Components
 
 - [Bar controller base](bar_controller_base)
-- [Bar controller lid](bar_controller_lid) - Includes space posts for:
+- [Bar controller lid](bar_controller_lid) - Includes posts for:
   - [KB2040](https://www.adafruit.com/product/5302)
 - [Bar controller gasket](bar_controller_gasket)
 - [Bar controller clamp](bar_controller_clamp)
@@ -17,4 +17,4 @@ This is meant to mount flush with the left handgrip. I have relocated all the OE
 
 ## Cable cutouts
 
-There is one cutout on outside (facing the front of the bike) to allow a USB cable through.
+There is one cutout on the outside (facing the front of the bike) to allow a USB cable through.
