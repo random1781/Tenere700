@@ -37,16 +37,16 @@ Remove the (3) [OEM Dampers](https://yamaha-motor.com/parts/diagram/10635215/242
 
 In the OEM configuration, the ambient [air temperature sensor](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=5YU858860000) is [bolted](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=913170501400) onto the [OEM bracket](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3F834L0000). The wire for the sensor splits off from the bundle of wires that connect to the [Display Meter](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3835002000).
 
-Zip-tie or tape the sensor inline with this bundle taking care to position it so that it is not exposed to direct sunlight. This helps keep the expected temperature range similar to what it would be in the OEM configuration. The whole bundle can be routed in between the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support) to keep it shielded/protected.
+Zip-tie or tape the sensor inline with this bundle taking care to position it so that it is not exposed to direct sunlight. This helps keep the expected temperature range similar to what it would be in the OEM configuration. The whole bundle can be routed in between the [Support Brackets](../support) to keep it shielded/protected.
 
 ---
 
-The M5 neoprene washers should go in between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support). The M5 oversized washers (2) should go in between the M5 locknuts and the bottom tabs and (2) in between the M5x22 screw head and the [Aux Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux).
+The M5 neoprene washers should go in between the tabs and the [Support Brackets](../support). The M5 oversized washers (2) should go in between the M5 locknuts and the bottom tabs and (2) in between the M5x22 screw head and the [Aux Brackets](../auxiliary).
 
 ## Other Notes
 
-- The M5 oversized neoprene washers are not available from McMaster. These are meant to dampen the whole bracket/display assembly as well as fill the gap between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support). The dimensions don't need to be exact and the only really significant dimension is the thickness. This should account for the distance between the tabs and the [Support Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support), which will vary, but is approximately 3-5mm.
-- The length of the M5x22 screws accommodates the [Aux Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux) with a 3mm gauge.
+- The M5 oversized neoprene washers are not available from McMaster. These are meant to dampen the whole bracket/display assembly as well as fill the gap between the tabs and the [Support Brackets](../support). The dimensions don't need to be exact and the only really significant dimension is the thickness. This should account for the distance between the tabs and the [Support Brackets](../support), which will vary, but is approximately 3-5mm.
+- The length of the M5x22 screws accommodates the [Aux Brackets](../auxiliary) with a 3mm gauge.
 - The cable from the [OEM Display Meter](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3835002000) sticks out the back about 25mm.
 
 ## Necessary hardware

@@ -36,11 +36,11 @@ It replaces the following OEM components:
 
 ##### Brackets
 
-  - [Support Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support) - two of these form the support bracket, replacing the [Headlight Stay](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F83210000)
-  - [Tower Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) - two of these form the tower itself
-  - [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter) - this is the bracket that the [OEM Display Meter](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3835002000) bolts to and replaces the [Display Meter Mount](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3F834L0000)
-  - [Aux Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux) - two of these attach to the sides, each offering a mount for 1x cigarette lighter-sized attachment and 2x switches
-  - [Nav Adjuster Bracket](bracket-nav_adjuster) - an *optional* bracket to attach larger navigation devices and provide adjustability
+  - [Support Bracket](brackets/support) - two of these form the support bracket, replacing the [Headlight Stay](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F83210000)
+  - [Tower Bracket](brackets/tower) - two of these form the tower itself
+  - [Meter Bracket](brackets/meter) - this is the bracket that the [OEM Display Meter](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3835002000) bolts to and replaces the [Display Meter Mount](https://yamaha-motor.com/parts/diagram/10635215/242368756?partNumber=BW3F834L0000)
+  - [Aux Bracket](brackets/auxiliary) - two of these attach to the sides, each offering a mount for 1x cigarette lighter-sized attachment and 2x switches
+  - [Nav Adjuster Bracket](brackets/nav-adjuster) - an *optional* bracket to attach larger navigation devices and provide adjustability
   
 ##### Lights
 
@@ -97,8 +97,8 @@ There is a substantial amount of flexibility regarding materials and fasteners u
 
 ## Documents
 
-- [Version history](https://github.com/random1781/Tenere700/tree/main/tower/Documentation/CHANGELOG.MD)
-- [Electronics build](https://github.com/random1781/Tenere700/tree/main/tower/electronics)
+- [Version history](docs/CHANGELOG.md)
+- [Electronics build](electronics)
 
 ## To do
 

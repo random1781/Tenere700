@@ -4,7 +4,7 @@
 
 ## Overview
 
-One Aux Bracket can be added per side to the outside face of the [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) to support the [OEM cigarette lighter port](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=B568254B0100) and an additional device such as a USB charger on the opposite side where the [OEM blank space](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=2BS247470000) is.
+One Aux Bracket can be added per side to the outside face of the [Tower Brackets](../tower) to support the [OEM cigarette lighter port](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=B568254B0100) and an additional device such as a USB charger on the opposite side where the [OEM blank space](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=2BS247470000) is.
 
 Both versions of this bracket support one cigarette lighter-style adapter while V06 adds two 12.5mm (0.5") cutouts for switches.
 
@@ -18,7 +18,7 @@ Both versions of this bracket support one cigarette lighter-style adapter while 
 
 ## Installation Notes
 
-This is simply bolted on to the side of the [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) using the lower [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter) bolts.
+This is simply bolted on to the side of the [Tower Brackets](../tower) using the lower [Meter Bracket](../meter) bolts.
 
 The wires for the [OEM cigarette lighter port](https://yamaha-motor.com/parts/diagram/10635215/242380396?partNumber=B568254B0100) will need to be extended in order for them to reach the connector.
 

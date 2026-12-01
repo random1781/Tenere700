@@ -26,9 +26,9 @@ Since using composites increases the complexity of fabrication, 7075 T6 aluminum
 
 ## Installation Notes
 
-This assembly should first be loosely bolted to the frame. Once in place, the [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) can be loosely mounted along with the [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter) and [Aux Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux).
+This assembly should first be loosely bolted to the frame. Once in place, the [Tower Brackets](../tower) can be loosely mounted along with the [Meter Bracket](../meter) and [Aux Bracket](../auxiliary).
 
-Once everything is in place, tighten the two frame bolts to a torque of "really tight" and then continue tightening the hardware for [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower).
+Once everything is in place, tighten the two frame bolts to a torque of "really tight" and then continue tightening the hardware for [Tower Brackets](../tower).
 
 ## Other Notes
 

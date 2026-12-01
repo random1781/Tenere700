@@ -36,4 +36,4 @@ If you find this useful, consider helping keep the ~~beer fridge~~ [Nalgene flas
 
 See what living on a couple motorcycles with a dog is like:
 
-[![advgoats.com](../../tower/images/assets/advgoats.png)](https://advgoats.com) [![Instagram](../../tower/images/assets/Instagram_Glyph_Gradient.png)](https://www.instagram.com/surak_and_scott)
+[![advgoats.com](../../nav-tower/images/assets/advgoats.png)](https://advgoats.com) [![Instagram](../../nav-tower/images/assets/Instagram_Glyph_Gradient.png)](https://www.instagram.com/surak_and_scott)

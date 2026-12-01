@@ -4,7 +4,7 @@
 
 ## Overview
 
-This bracket bolts on to a standard [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) with AMPS pattern and to the [Tower Brackets](../bracket-tower) using M5 threaded knobs to provide rotational adjustment of a navigation device in addition to extra support for the assembly as a whole. A navigation device with an AMPS pattern can be mounted in one of two landscape positions (high or low) or in portrait.
+This bracket bolts on to a standard [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) with AMPS pattern and to the [Tower Brackets](../tower) using M5 threaded knobs to provide rotational adjustment of a navigation device in addition to extra support for the assembly as a whole. A navigation device with an AMPS pattern can be mounted in one of two landscape positions (high or low) or in portrait.
 
 ![Nav Adjuster Bracket Bracket in assembly](images/close-up_in_assembly.png)
 
@@ -26,7 +26,7 @@ Bend lines are indicated by dashed lines and are dimensioned in accordance with 
 
 The [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) should not be tightened as much as it would be for standalone use in order to allow rotational adjustment using the knobs only. Tighten the [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) enough to be movable with some tension when rotating it from the bottom of the Nav Adjuster Bracket. Ensure that you use locknuts for the bolts holding the [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) on.
 
-The oversized neoprene washers go in between the [Tower Brackets](../bracket-tower) and the Nav Adjuster Bracket with the carriage bolts.
+The oversized neoprene washers go in between the [Tower Brackets](../tower) and the Nav Adjuster Bracket with the carriage bolts.
 
 ## Other Notes
 
@@ -36,7 +36,7 @@ The distance from the center of the [GPS support bar](https://yamaha-motor.com/p
 
 The GPS bar clamp in this reference design has a total height of 22mm, meaning the front and back surfaces are 11mm from the center of the [GPS support bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000). [16mm spacers](https://www.mcmaster.com/94669A183/) are used in order to bring the total distance from the center of the [GPS support bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000) to the rear face of the Nav Adjuster Bracket to 26mm.
 
-The absolute limits are 16mm-33mm. Distances <25mm will place the front face of the Nav Adjuster Bracket below the [Tower Brackets](../bracket-tower). Nav devices wider than the width of the [Tower Brackets](../bracket-tower) (~125mm) will impact.
+The absolute limits are 16mm-33mm. Distances <25mm will place the front face of the Nav Adjuster Bracket below the [Tower Brackets](../tower). Nav devices wider than the width of the [Tower Brackets](../tower) (~125mm) will impact.
 
 ## Necessary hardware
 

@@ -8,8 +8,8 @@ Two of these form the tower assembly and serve as the base for all components ot
 
 This bracket provides the mounting points for:
 
-- [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter)
-- [Aux Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-aux)
+- [Meter Bracket](../meter)
+- [Aux Bracket](../auxiliary)
 - Light(s)
 - OEM side panels ([BW3-F836K-00-00](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F836K0000) and [BW3-F836L-00-00](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F836L0000))
 - [OEM GPS bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000)
@@ -24,7 +24,7 @@ This bracket provides the mounting points for:
 
 These primarily provide attachment points for other components and clamp everything together. The spacers and light provide lateral strength and together with the OEM side panels create a very strong assembly. They could be made out of composites, but at a significant cost with a negligible strength/weight benefit.
 
-My first version was made from 7075. After 18,000 miles and time near the ocean, there was some [slight discoloration/darkening](../images/production/misc/bracket-tower_comparison.jpg) of the material. I opted for 6061 for the second version of these to see if its higher corrosion-resistance would prevent this, however they haven't been on long enough to make an assessment.
+My first version was made from 7075. After 18,000 miles and time near the ocean, there was some [slight discoloration/darkening](../../images/production/misc/bracket-tower_comparison.jpg) of the material. I opted for 6061 for the second version of these to see if its higher corrosion-resistance would prevent this, however they haven't been on long enough to make an assessment.
 
 ## Installation Notes
 
@@ -60,19 +60,19 @@ Once this is complete, tighten the nuts on the M6x40 bolts. They should be just 
 
 1. [OEM GPS bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000)
 2. Slot for tablet mount
-3. [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter)
-4. [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter)
+3. [Meter Bracket](../meter)
+4. [Meter Bracket](../meter)
 5. XL80 rotational adjustment
-6. [Support Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support) attachment point (threaded rod)
+6. [Support Bracket](../support) attachment point (threaded rod)
 7. LP4 rotational adjustment
 8. Primary light
 9. Secondary light with vertical adjustment
-10. [Support Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-support) attachment point (M8x65 bolts and coupler)
+10. [Support Bracket](../support) attachment point (M8x65 bolts and coupler)
 11. Secondary attachment point for side panels - alignment not yet verified
 
 ---
 
-The length of the spacers has some tolerance. +/- 1-3mm is acceptable without needing different hardware, and +/- 5-6mm is the maximum allowable. Any *more* than this and the Tower Brackets will reach the extent of the [OEM GPS bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000) and will impact the side panels where it attaches to. Any *less* and the [Meter Bracket](https://github.com/random1781/Tenere700/tree/main/tower/bracket-meter) won't fit.
+The length of the spacers has some tolerance. +/- 1-3mm is acceptable without needing different hardware, and +/- 5-6mm is the maximum allowable. Any *more* than this and the Tower Brackets will reach the extent of the [OEM GPS bar](https://yamaha-motor.com/parts/diagram/10635215/242410301?partNumber=BW3F831T0000) and will impact the side panels where it attaches to. Any *less* and the [Meter Bracket](../meter) won't fit.
 
 ---
 

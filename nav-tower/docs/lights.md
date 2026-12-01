@@ -27,7 +27,7 @@ If you wish to dim an aftermarket light, generally any PWM dimmer will work, suc
 - [Skene IQ-275X](https://skenelights.com/skene-iq-275x.html) is a good way to control the lights without being [excessively complicated, expensive, or unnecessarily connecting to the CAN bus](https://www.hexezcan.com/select-your-bike-yamaha/).
 - [Eastern Beaver EB-DimR 1/2](https://www.easternbeaver.com/Main/Products/Light_Accessories/Led_Light_Accessories.html)
 
-The Tenere's high beam is a bit different than most. If you want to use a light with built-in dimming or if you have a non-X version of the Skene controller, you'll need to use a relay. Read about that [here](https://github.com/random1781/Tenere700/tree/main/tower/Documentation/tenere_high_beam.md).
+The Tenere's high beam is a bit different than most. If you want to use a light with built-in dimming or if you have a non-X version of the Skene controller, you'll need to use a relay. Read about that [here](tenere_high_beam.md).
 
 ## Aftermarket light specs
 
@@ -59,7 +59,7 @@ These lights have been installed and fit:
   - Requires an automotive relay to use the built-in dimming feature
   - NOTE: This light is extremely bright, and the 80% dimming feature is convenient but not dim enough for road use at its intended angle. This means that, in order to not be a dick to others in front of you, the light needs to be angled downward more than is ideal.
 - Baja Designs LP4 Pro
-  - No hardware needed; it fits between the [Tower Brackets](https://github.com/random1781/Tenere700/tree/main/tower/bracket-tower) and the included hardware works.
+  - No hardware needed; it fits between the [Tower Brackets](../brackets/tower) and the included hardware works.
   - Requires a separate dimmer
   - NOTE: This has separate LEDs that are angled off to the side which provide excellent near-field illumination from a single light. This contrasts with virtually all other lights whose LEDs face exclusively forward and rely on lenses to angle the light. The drawback is that these side-LEDs are dimmed along with the main LEDs.
   
@@ -69,13 +69,13 @@ These are a few that have been digitally mocked-up based on schematics:
 
 <p align="center">
     Baja Designs Squadron Pro and (2) S1s<br>
-    <img src="./images/lights/squadron_s1.jpg">
+    <img src="images/lights/squadron_s1.jpg">
 </p>
 <p align="center">
     Ruby R7<br>
-    <img src="./images/lights/r7.jpg">
+    <img src="images/lights/r7.jpg">
 </p>
 <p align="center">
     Denali D7 Pro<br>
-    <img src="./images/lights/d7pro.jpg">
+    <img src="images/lights/d7pro.jpg">
 </p>
