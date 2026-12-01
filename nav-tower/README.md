@@ -21,7 +21,7 @@ The functional goals are to:
 
 The unintentional benefits:
 - Increased airflow (if you don't cover the front)
-- Additional storage space - a spare tube fits perfectly in between the brackets
+- Additional storage space - up to two tubes with one light
 - Additional lateral strength
 
 ## How does it work?
@@ -109,6 +109,21 @@ Add documentation:
 - Wiring an aftermarket light to the Tenere's high beam switch
 - Add additional light mockups
 - Detail electronics build
+
+## AI usage
+
+I initially had assistance from both ChatGPT and Claude to improve the very poor Arduino code I hastily wrote while my Tenere was receiving maintenance in Bogota, Colombia. I recently sicced Claude on this repo because it's been neglected for a bit. I'm reorganizing it and preparing to begin adding details of both the second version of the [Rally Dash](https://t7.advgoats.com/dash/overview-v1) and the [Nav Tab](https://t7.advgoats.com/navtab/overview). It turns out I had *a lot* of spelling errors.
+
+I will be using AI heavily as this project progresses:
+
+- Arduino code generation
+- Linux configuration and deployment for the Nav Tab
+- Repo maintenance: spell check, organization, bulk tasks, etc.
+- Experiment part design (e.g. enclosures, optimizing placement, tolerance adjustments, etc.)
+
+All text/writing is my own.
+
+I use both Claude and ChatGPT.
 
 ## Discussion, feedback, and questions
 
