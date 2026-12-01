@@ -1,10 +1,10 @@
 # Nav Adjuster Bracket
 
-![Nav Adjuster Bracket Bracket](images/v06/bracket-nav_adjuster-v06.png)
+![Nav Adjuster Bracket Bracket](images/v07/bracket-nav_adjuster-v07.png)
 
 ## Overview
 
-This bracket bolts on to a standard [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) with AMPS pattern and to the [Tower Brackets](../bracket-tower) using M5 threaded knobs to provide rotational adjustment of a navigation device in addition to extra support for the assembly as a whole. A navigation device with an AMPS pattern can be mounted in one of two positions (high or low).
+This bracket bolts on to a standard [GPS bar clamp](https://adv-tim.com/products/amps-base-12mm) with AMPS pattern and to the [Tower Brackets](../bracket-tower) using M5 threaded knobs to provide rotational adjustment of a navigation device in addition to extra support for the assembly as a whole. A navigation device with an AMPS pattern can be mounted in one of two landscape positions (high or low) or in portrait.
 
 ![Nav Adjuster Bracket Bracket in assembly](images/close-up_in_assembly.png)
 
@@ -50,6 +50,10 @@ The absolute limits are 16mm-33mm. Distances <25mm will place the front face of 
 |M5 locknut|[93625A114](https://www.mcmaster.com/93625A114)|4[^1]|
 
 [^1]: this hardware is dependent on the particular GPS bar clamp used
+
+## Version History
+
+- v07 - Add portrait AMPS pattern
 
 ## Support
 
