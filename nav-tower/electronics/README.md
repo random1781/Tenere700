@@ -1,6 +1,6 @@
 # Electronics build
 
-![Electronics overview](V01/images/towerelec_overview.png)
+![Electronics overview](v01/images/towerelec_overview.png)
 
 This is the first version of the dash electronics.
 
@@ -33,38 +33,38 @@ These are essentially off-the-shelf components consisting mostly of [Adafruit](h
 
 This is the box on the side of the tower that houses the majority of the electronics.
 
-- [Electronics Enclosure Assembly](V01/enclosure_electronics)
-  - [Enclosure base](V01/enclosure_electronics/enclosure_electronics_base) - Includes mounting posts for: 
+- [Electronics Enclosure Assembly](v01/enclosure_electronics)
+  - [Enclosure base](v01/enclosure_electronics/enclosure_electronics_base) - Includes mounting posts for: 
     - [RP2040 CAN Feather](https://www.adafruit.com/product/5724)
     - [CoolGear CG-3590X4AX1C-PD-PCBA USB hub](https://www.coolgear.com/product/4-port-usb-3-2-gen-1-micro-powered-hub-pcba-w-gl3590-chipset-esd-surge-protection)
     - [IMU](https://www.adafruit.com/product/4502)
-  - [Enclosure lid](V01/enclosure_electronics/enclosure_electronics_lid) - Includes mounting posts for: 
+  - [Enclosure lid](v01/enclosure_electronics/enclosure_electronics_lid) - Includes mounting posts for: 
     - [NEO-M9N GPS](https://www.sparkfun.com/products/17285)
-  - [Enclosure gasket](V01/enclosure_electronics/enclosure_electronics_gasket)
+  - [Enclosure gasket](v01/enclosure_electronics/enclosure_electronics_gasket)
 
 ### Display / Antenna
 
 The displays are mounted to the GPS bar clamp along with the GPS antenna.
 
-- [Display Enclosure Assembly](V01/enclosure_display)
-  - [Enclosure base](V01/enclosure_display/enclosure_display_base) - Includes mounting posts for: 
+- [Display Enclosure Assembly](v01/enclosure_display)
+  - [Enclosure base](v01/enclosure_display/enclosure_display_base) - Includes mounting posts for: 
     - [Seven segment backpack and displays](https://www.adafruit.com/product/878)
     - [NeoPixel Stick 8](https://www.adafruit.com/product/1426)
-  - [Enclosure lid](V01/enclosure_display/enclosure_display_lid)
-  - [Enclosure gasket](V01/enclosure_display/enclosure_display_gasket)
-  - [Enclosure lens](V01/enclosure_display/enclosure_display_lens)
-- [Enclosure mounting bracket](V01/enclosure_display/bracket_display)
-- [Antenna mounting bracket](V01/enclosure_display/bracket_antenna)
+  - [Enclosure lid](v01/enclosure_display/enclosure_display_lid)
+  - [Enclosure gasket](v01/enclosure_display/enclosure_display_gasket)
+  - [Enclosure lens](v01/enclosure_display/enclosure_display_lens)
+- [Enclosure mounting bracket](v01/enclosure_display/bracket_display)
+- [Antenna mounting bracket](v01/enclosure_display/bracket_antenna)
   - [ANN-MB-00 GPS Antenna](https://www.mouser.com/ProductDetail/u-blox/ANN-MB-00?qs=CiayqK2gdcLD35zjsrMkTw%3D%3D&srsltid=AfmBOopE4NwvK-NwnYeN03ZKSZuy5o31hP3ZSBpxcxob4BpL1pjlFRlus)
 
 ### Rotary Encoders
 
-- [Encoder Enclosure Assembly](V01/enclosure_encoder)
-  - [Enclosure base](V01/enclosure_encoder/enclosure_encoder_base) - Includes mounting posts for: 
+- [Encoder Enclosure Assembly](v01/enclosure_encoder)
+  - [Enclosure base](v01/enclosure_encoder/enclosure_encoder_base) - Includes mounting posts for: 
     - [I2C Active Terminator](https://www.adafruit.com/product/4756)
-  - [Enclosure lid](V01/enclosure_encoder/enclosure_encoder_lid) - Includes cutouts to mount:
+  - [Enclosure lid](v01/enclosure_encoder/enclosure_encoder_lid) - Includes cutouts to mount:
     - [NeoRotary 4](https://www.adafruit.com/product/5752)
-  - [Enclosure gasket](V01/enclosure_encoder/enclosure_encoder_gasket)
+  - [Enclosure gasket](v01/enclosure_encoder/enclosure_encoder_gasket)
 
 ### Bar Controller
 
@@ -84,5 +84,5 @@ About as necessary as any other mod people do to their bikes.
 
 When I initially began spitballing a tower, I wanted to completely exclude the OEM dash. While this is 98% feasible, the odometer and trip meter are calculated and stored in the OEM dash. Because of this, while virtually everything about the bike is easily available from the CAN bus with a cheap dongle, these values aren't because they never leave the OEM dash. The trip meter in particular is really important to me because I'm normally a frequent user of it while riding offroad, but the Tenere's UI makes it unusable for this purpose.
 
-![Production dash](V01/images/production_dash.jpg)
-![Electronics enclosure](V01/images/electronics_enclosure.jpg)
+![Production dash](v01/images/production_dash.jpg)
+![Electronics enclosure](v01/images/electronics_enclosure.jpg)
